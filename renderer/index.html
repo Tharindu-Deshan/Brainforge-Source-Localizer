@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';">
+    <title>BrainForge Localizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>BrainForge Localizer</h1>
+            <p class="subtitle">A powerful desktop application built with Electron</p>
+        </header>
+
+        <main class="main-content">
+            <div class="welcome-section">
+                <h2>Welcome to BrainForge Localizer</h2>
+                <p>This is your Electron desktop application. You can start building your features here.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Cross-Platform</h3>
+                    <p>Runs on Windows, macOS, and Linux</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Modern UI</h3>
+                    <p>Built with modern web technologies</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Secure</h3>
+                    <p>Follows Electron security best practices</p>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="aboutBtn" class="btn btn-primary">About Application</button>
+                <button id="openFileBtn" class="btn btn-secondary">Open File</button>
+                <button id="newFileBtn" class="btn btn-secondary">New File</button>
+            </div>
+
+            <div class="info-section">
+                <h3>Application Information</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Version:</strong>
+                        <span id="appVersion">Loading...</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Platform:</strong>
+                        <span id="platform">Loading...</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Node.js:</strong>
+                        <span id="nodeVersion">Loading...</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Electron:</strong>
+                        <span id="electronVersion">Loading...</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 BrainForge Localizer. Built with Electron.</p>
+        </footer>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
